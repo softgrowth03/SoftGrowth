@@ -1,0 +1,187 @@
+{
+  "users": [
+    {
+      "name": "Soft-Growth Admin",
+      "email": "admin@softgrowth.com",
+      "password_hash": "scrypt:32768:8:1$j4bOY6KfrkWgCXL4$83f4fe534538df8fc43d599d27f61f2026140c6e68fc15af41d74c425b52545d3de9d45a5f40b00ed7e9a4e0d8f1ba122dd983d8cac84e3d008a63e05fd26ac5",
+      "role": "admin",
+      "phone": "+91 9052743029",
+      "locality": "Studio HQ",
+      "created_at": "2026-10-28T12:36:50.943794",
+      "_id": "e2d4bc37-54ac-4ddf-859b-5c9e82914925"
+    }
+  ],
+  "packages": [
+    {
+      "_id": "pkg-starter",
+      "title": "Starter Business Website",
+      "badge": "Essential Web Presence",
+      "price": 6999,
+      "currency": "INR",
+      "deposit_rate": 0.3,
+      "deposit_amount": 2099,
+      "delivery_days": "4-5 Days",
+      "popular": false,
+      "description": "High-converting, mobile-responsive website designed to showcase your services, capture leads, and establish local authority.",
+      "features": [
+        "1 to 4 Handcrafted Responsive Pages",
+        "100% Mobile & Tablet Responsive UI",
+        "Direct WhatsApp Click-to-Chat & Call Button",
+        "Google Maps Locality Embed & Basic SEO",
+        "Contact & Enquiry Form with Email Alerts",
+        "Free 1 Year SSL Certificate & Domain Setup",
+        "Blazing Fast <1s Page Load Speed"
+      ]
+    },
+    {
+      "_id": "pkg-growth",
+      "title": "Growth Web & Booking Portal",
+      "badge": "Most Popular for Clinics & Services",
+      "price": 14999,
+      "currency": "INR",
+      "deposit_rate": 0.3,
+      "deposit_amount": 4499,
+      "delivery_days": "7-10 Days",
+      "popular": true,
+      "description": "Feature-rich custom website with automated appointment scheduling, client booking engine, and local SEO dominance.",
+      "features": [
+        "Up to 8 Custom Designed Pages",
+        "Automated Appointment / Table Booking Engine",
+        "Dynamic Portfolio & Gallery Showcase",
+        "Google Business Profile & Local Map Pack SEO",
+        "Client Review Sliders & Social Media Feeds",
+        "Lightning Fast 99+ PageSpeed Optimization",
+        "Admin Content Dashboard Access",
+        "3 Months Free Maintenance & Updates"
+      ]
+    },
+    {
+      "_id": "pkg-ecommerce",
+      "title": "E-Commerce & Online Web Store",
+      "badge": "Full Digital Storefront",
+      "price": 24999,
+      "currency": "INR",
+      "deposit_rate": 0.3,
+      "deposit_amount": 7499,
+      "delivery_days": "10-14 Days",
+      "popular": false,
+      "description": "Complete e-commerce store with product catalog, cart checkout, UPI/Card payment gateway, and WhatsApp order alerts.",
+      "features": [
+        "Full Product Catalog & Category Management",
+        "Integrated Razorpay / UPI / Card Payments",
+        "Instant WhatsApp & Email Order Alerts",
+        "Customer Login & Order Tracking Dashboard",
+        "Discount Codes & Promotional Banners",
+        "Inventory Management & Stock Tracking",
+        "Complete Source Code Handover",
+        "6 Months Technical Support"
+      ]
+    },
+    {
+      "_id": "pkg-enterprise",
+      "title": "Custom Web Application & Portal",
+      "badge": "Scalable Web Architecture",
+      "price": 39999,
+      "currency": "INR",
+      "deposit_rate": 0.3,
+      "deposit_amount": 11999,
+      "delivery_days": "14-18 Days",
+      "popular": false,
+      "description": "Enterprise-grade custom web application, multi-tier client portal, SaaS dashboard, or complex operational web system.",
+      "features": [
+        "Custom Full-Stack Web App (React / Next / Node)",
+        "Role-Based User Authentication & Permissions",
+        "Custom Database Architecture & Secure APIs",
+        "Real-Time Dashboard & Reporting Tools",
+        "SMS & WhatsApp Automated Notifications",
+        "Automated Daily Cloud Backups & SSL",
+        "Complete Source Code & Intellectual Property",
+        "1-Year Dedicated Maintenance & Server Care"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "_id": "srv-custom-dev",
+      "title": "Custom Website Development",
+      "icon": "Code",
+      "short_desc": "Pixel-perfect, handcrafted websites built with React and modern tech that load in milliseconds.",
+      "deliverables": [
+        "Clean Modular Code",
+        "Fast Performance",
+        "Cross-Browser Tested",
+        "Zero Bloat"
+      ],
+      "created_at": "2026-10-28T12:36:51.082146"
+    },
+    {
+      "_id": "srv-local-seo",
+      "title": "Local SEO & Google Maps",
+      "icon": "MapPin",
+      "short_desc": "Ensure your business appears first when customers in your area search for your services.",
+      "deliverables": [
+        "Google Business Optimization",
+        "Locality Keyword Strategy",
+        "Schema Markup",
+        "Citation Setup"
+      ],
+      "created_at": "2026-10-28T12:36:51.083145"
+    },
+    {
+      "_id": "srv-uiux",
+      "title": "UI / UX Design & Branding",
+      "icon": "Palette",
+      "short_desc": "Modern dark & neon or clean corporate aesthetics that reflect your brand and delight visitors.",
+      "deliverables": [
+        "Interactive Prototypes",
+        "Brand Color Scheme",
+        "Typography Guide",
+        "Mobile-First Layouts"
+      ],
+      "created_at": "2026-10-28T12:36:51.084153"
+    },
+    {
+      "_id": "srv-ecommerce",
+      "title": "Local E-Commerce & Ordering",
+      "icon": "ShoppingBag",
+      "short_desc": "Sell directly to local customers with instant UPI, WhatsApp order pings, and delivery tracking.",
+      "deliverables": [
+        "Seamless Checkout",
+        "UPI & Card Gateways",
+        "Order Notifications",
+        "Inventory Control"
+      ],
+      "created_at": "2026-10-28T12:36:51.086147"
+    },
+    {
+      "_id": "srv-redesign",
+      "title": "Website Revamp & Speedup",
+      "icon": "Zap",
+      "short_desc": "Transform an outdated, slow website into an ultra-modern conversion machine.",
+      "deliverables": [
+        "Speed Optimization",
+        "Mobile Overhaul",
+        "SEO Retention",
+        "Security Hardening"
+      ],
+      "created_at": "2026-10-28T12:36:51.087147"
+    },
+    {
+      "_id": "srv-maintenance",
+      "title": "Hosting & Local Care Plan",
+      "icon": "ShieldCheck",
+      "short_desc": "Stress-free cloud hosting, daily backups, uptime monitoring, and personal on-call local support.",
+      "deliverables": [
+        "99.9% Uptime Hosting",
+        "Daily Backups",
+        "SSL Renewal",
+        "Priority WhatsApp Support"
+      ],
+      "created_at": "2026-10-28T12:36:51.088147"
+    }
+  ],
+  "requirements": [],
+  "tokens": [],
+  "payments": [],
+  "inquiries": []
+}

@@ -1,0 +1,141 @@
+/* Global Resets & Soft-Growth Neo-Editorial Freelance Design System (Matching WORR Reference) */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800;1,900&family=Space+Grotesk:wght@500;700;800&display=swap');
+
+:root {
+  /* Brand Primary: Warm Vibrant Coral / Orange */
+  --coral-primary: #f05c3b;
+  --coral-dark: #de4e2e;
+  --coral-light: #f37356;
+  --coral-surface: #fa6847;
+  --coral-tint: #ffefe9;
+
+  /* Brand Secondary: Royal Purple & Midnight Indigo */
+  --purple-royal: #6e38f7;
+  --purple-hover: #5d2ce0;
+  --purple-deep: #1e1238;
+  --purple-dark: #140c26;
+  --purple-card: #231640;
+  --purple-lavender: #bfa5ff;
+  --purple-soft: #f2edff;
+
+  /* Brand Accents: Sunny Yellow & Warm Cream */
+  --yellow-sunny: #ffe14d;
+  --yellow-hover: #ffd826;
+  --yellow-warm: #ffd633;
+  --yellow-card: #ffde59;
+  --yellow-soft: #fffde6;
+
+  /* Neutrals */
+  --bg-white: #ffffff;
+  --bg-cream: #faf7f2;
+  --bg-gray-soft: #f4f5f8;
+  --text-dark: #121217;
+  --text-muted-dark: #555b68;
+  --text-white: #ffffff;
+  --text-muted-white: rgba(255, 255, 255, 0.85);
+  --dark-topbar: #0d0e12;
+
+  --border-coral-subtle: rgba(255, 255, 255, 0.22);
+  --border-light: rgba(0, 0, 0, 0.08);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  /* Fonts */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-mono: 'Space Grotesk', monospace;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 16px 36px rgba(0, 0, 0, 0.08);
+  --shadow-lift: 0 20px 45px rgba(0, 0, 0, 0.14);
+  --shadow-deep: 0 30px 60px rgba(18, 18, 23, 0.25);
+  --shadow-tilted: 0 25px 50px -12px rgba(0, 0, 0, 0.22);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-heading);
+  background-color: var(--coral-primary);
+  color: var(--text-dark);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--coral-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--purple-royal);
+  color: #ffffff;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow-x: hidden;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 249, 51, 0.5);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

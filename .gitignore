@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build output
+frontend/dist/
+dist/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Local databases and logs
+backend/data/db.json
+*.log
+
+# Tool and operating system files
+.vercel/
+.render/
+.DS_Store
+Thumbs.db
+Desktop.ini
