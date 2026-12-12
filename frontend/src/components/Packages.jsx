@@ -193,31 +193,6 @@ export default function Packages({ onSelectPackage }) {
                     <span>Select & Submit Requirement</span>
                     <ArrowRight size={15} />
                   </button>
-
-                  <div className="pkg-wa-quick-row">
-                    <span className="pkg-wa-label">WhatsApp directly:</span>
-                    <div className="pkg-wa-pills-group">
-                      <a 
-                        href={getWhatsAppUrl(GOWTHAM_PHONE, 'Gowtham', pkg)}
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="pkg-wa-chip gowtham"
-                        title="Chat with Gowtham on WhatsApp (+91 9052743029)"
-                      >
-                        <span>Gowtham</span>
-                      </a>
-                      <span className="pkg-wa-dot">•</span>
-                      <a 
-                        href={getWhatsAppUrl(SANKAR_PHONE, 'Sankar', pkg)}
-                        target="_blank" 
-                        rel="noopener noreferrer"
-                        className="pkg-wa-chip sankar"
-                        title="Chat with Sankar on WhatsApp (+91 9398965591)"
-                      >
-                        <span>Sankar</span>
-                      </a>
-                    </div>
-                  </div>
                 </div>
               </div>
             );
