@@ -1,7 +1,32 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight, Sparkles, Laptop, Globe, ShieldCheck, Zap } from 'lucide-react';
 
 export default function Hero({ onOpenRequirement, onStartWebsite, onExploreWork }) {
+  const heroRef = useRef(null);
+  const [isInView, setIsInView] = useState(false);
+
+  useEffect(() => {
+    const el = heroRef.current;
+    if (!el) return;
+
+    // Trigger initial entrance animation right after mount
+    const rafId = requestAnimationFrame(() => {
+      setIsInView(true);
+    });
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsInView(entry.isIntersecting);
+      },
+      { threshold: 0.12 }
+    );
+
+    observer.observe(el);
+    return () => {
+      cancelAnimationFrame(rafId);
+      observer.disconnect();
+    };
+  }, []);
   // 7 Real Local Business Customers who built their websites with Soft-Growth
   const clientCards = [
     {
@@ -63,7 +88,11 @@ export default function Hero({ onOpenRequirement, onStartWebsite, onExploreWork 
   ];
 
   return (
-    <section id="hero" className="hero-editorial-section">
+    <section
+      id="hero"
+      ref={heroRef}
+      className={`hero-editorial-section ${isInView ? 'hero-in-view' : 'hero-out-view'}`}
+    >
       <div className="section-container hero-editorial-container">
         
         {/* Top Floating Badge & Hand-Drawn Sketch Arrow */}

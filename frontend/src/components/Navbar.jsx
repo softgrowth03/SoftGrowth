@@ -10,7 +10,17 @@ export default function Navbar({ onOpenAuth, onOpenRequirement, onScrollToOffers
   const { user, isAdmin, logout } = useAuth();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [profileMenuOpen, setProfileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const profileMenuRef = useRef(null);
+
+  useEffect(() => {
+    const onScroll = () => {
+      setIsScrolled(window.scrollY > 24);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
@@ -69,7 +79,7 @@ export default function Navbar({ onOpenAuth, onOpenRequirement, onScrollToOffers
         </div>
       </div>
 
-      <header className="navbar-header">
+      <header className={`navbar-header ${isScrolled ? 'scrolled' : ''}`}>
         <div className="navbar-container">
           {/* Brand Logo */}
           <div onClick={() => setCurrentView('landing')}>
@@ -256,8 +266,7 @@ export default function Navbar({ onOpenAuth, onOpenRequirement, onScrollToOffers
         </div>
 
         {/* Mobile Drawer */}
-        {mobileMenuOpen && (
-          <div className="mobile-drawer">
+        <div className={`mobile-drawer ${mobileMenuOpen ? 'open' : 'closed'}`} aria-hidden={!mobileMenuOpen}>
             <div className="mobile-drawer-inner">
               <div className="mobile-links">
                 {navLinks.map((link, idx) => (
@@ -365,8 +374,7 @@ export default function Navbar({ onOpenAuth, onOpenRequirement, onScrollToOffers
                 )}
               </div>
             </div>
-          </div>
-        )}
+        </div>
       </header>
     </>
   );
